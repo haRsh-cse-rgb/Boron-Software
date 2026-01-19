@@ -1,0 +1,17 @@
+Application Wizard Instructions:
+
+The Application Wizard has finished creating your application.  Throughout the project, you will find code comments indicating what you should do to add your own functionality to the project.  Search for "TO DO" in the comments within the project for more information.
+
+What To Do Next
+===============
+You can save this report by clicking the "Save" button, or you can discard it by clicking "Close".  Once you are returned to the Visual Basic environment, run your application!  Press F5 or choose Start from the Run menu.
+
+The Application Wizard has created the foundation for your application.  You can begin by editing the project to fit your needs or you can run these other Wizards to provide more functionality:
+
+Data Form Wizard - Add more complex forms based upon your local or remote data sources to your application.
+
+Class Builder - Provide a rich object model for your application using this tool.
+
+ActiveX Document Wizard - Translate any of the forms in your application to ActiveX Documents using this wizard.
+
+

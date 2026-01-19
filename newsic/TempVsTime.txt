@@ -1,0 +1,1 @@
+S.No.         CoreTemp(k)   PeripheryTemp               MiddleTemp(k)               RefractoryTemp(k)           Time(hrs)
